@@ -1,0 +1,11 @@
+# Private applications and candidate-specific data
+vagas/
+*.local.md
+Profile.pdf
+
+# Python / tests / local env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
