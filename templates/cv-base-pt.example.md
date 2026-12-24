@@ -1,7 +1,7 @@
 # Linus Torvalds
 **Estudante de Ciência da Computação | Sistemas, C, Shell Scripting & Ferramentas CLI**
 
-> Aviso de demonstração: Persona fictícia inspirada em um Linus Torvalds em início de carreira (início dos anos 1990, nível júnior/acadêmico). Todos os contatos, empresas, métricas e datas são exemplos sintéticos.
+> Aviso de demonstração: Persona fictícia inspirada em um Linus Torvalds em início de carreira (recorte demo: 02/1992, nível júnior/acadêmico). Todos os contatos, empresas, métricas e datas são exemplos sintéticos.
 
 Helsinki, Finlândia (Disponível para Remoto/Híbrido) | +00 (00) 00000-0000 | linus.demo@example.invalid | linkedin.com/in/example-linus | github.com/example-linus
 
@@ -22,7 +22,7 @@ Estudante de Ciência da Computação na University of Helsinki com foco prátic
 
 ## Experiência Profissional
 
-### Estagiário de Sistemas e Ferramentas – Nordic Mail Systems (Empresa Fictícia) | 05/1991 – 08/1991
+### Estagiário de Sistemas e Ferramentas – Nordic Mail Systems | 05/1991 – 08/1991
 *Helsinki, Finlândia*
 Atuação em manutenção de scripts operacionais, análise de logs e automação de rotinas de transferência em lote em servidores Unix.
 * Desenvolvi um parser de logs em linha de comando em C para inspecionar ~12.000 registros diários de transferência em lote, substituindo conferências manuais por resumos estruturados.
@@ -31,7 +31,7 @@ Atuação em manutenção de scripts operacionais, análise de logs e automaçã
 
 ---
 
-## Vivência Acadêmica e Ensino (Separada do Tempo Corporativo)
+## Vivência Acadêmica e Ensino
 
 ### Monitor de Sistemas Operacionais e Programação em C – University of Helsinki | 09/1991 – atual
 *Helsinki, Finlândia*
@@ -40,7 +40,7 @@ Atuação em manutenção de scripts operacionais, análise de logs e automaçã
 * Mantive a documentação de laboratório sobre flags do `gcc`, arquivos `make` e depuração básica com `gdb`.
 * Consolidei erros recorrentes dos alunos e colaborei com os docentes na revisão de dois roteiros de laboratório.
 
-### Auxiliar de Laboratório – Helsinki Computing Centre (Unidade Fictícia) | 09/1990 – 04/1991
+### Auxiliar de Laboratório – Helsinki Computing Centre | 09/1990 – 04/1991
 *Helsinki, Finlândia*
 * Auxiliei pesquisadores com scripts utilitários em C e x86 assembly para indexação de texto e diagnósticos básicos de sistema de arquivos em estações Minix.
 * Automatizei a verificação de checksums de backup em diretórios compartilhados utilizando rotinas noturnas via `cron` e manifestos em arquivo texto.
@@ -60,12 +60,12 @@ Atuação em manutenção de scripts operacionais, análise de logs e automaçã
 ---
 
 ## Certificações
-* **POSIX & Unix Systems Programming Workshop** – University of Helsinki Computing Centre (Fictício) | 05/1991
-* **Systems Safety & Documentation Fundamentals Badge (Placeholder)** | 01/1992
+* **POSIX & Unix Systems Programming Workshop** – University of Helsinki Computing Centre | 05/1991
+* **Systems Safety & Documentation Fundamentals Badge** | 01/1992
 
 ---
 
 ## Idiomas
 * **Sueco:** Nativo
 * **Finlandês:** Nativo / Bilíngue
-* **Inglês:** Proficiência Profissional (B2/C1)
+* **Inglês:** Avançado (C1)

@@ -1,14 +1,14 @@
 # Linus Torvalds
 **Software Engineering Candidate | Systems Programming, Automated Testing & Technical Documentation**
 
-> Demo Notice: Fictional early-career Linus Torvalds persona (early 1990s). Generated solely as an end-to-end test of the AI Career Agent workflow; all contacts and entities are synthetic.
+> Demo Notice: Fictional early-career Linus Torvalds persona (demo snapshot: 02/1992). Generated solely as an end-to-end test of the AI Career Agent workflow; all contacts and entities are synthetic.
 
 Helsinki, Finland (Open to Remote) | +00 (00) 00000-0000 | linus.demo@example.invalid | linkedin.com/in/example-linus | github.com/example-linus
 
 ---
 
 ## Professional Summary
-Computer Science undergraduate at the University of Helsinki with hands-on experience building, testing, and explaining working software across internship and academic lab environments. Focused on clear technical writing, reproducible test harnesses, low-level debugging, and small, reliable CLI tooling built at \$0.00 third-party licensing cost. Known for curiosity, perseverance on hard debugging problems, and speaking up early when specifications or edge cases are unclear.
+Computer Science undergraduate at the University of Helsinki with hands-on experience building, testing, and explaining working software across internship and academic lab environments. Focused on clear technical writing, reproducible test harnesses, low-level debugging, and reliable CLI tooling built at \$0.00 licensing cost.
 
 ---
 
@@ -22,7 +22,7 @@ Computer Science undergraduate at the University of Helsinki with hands-on exper
 
 ## Professional Experience
 
-### Junior Systems & Tooling Intern – Nordic Mail Systems (Fictional Demo Co.) | 05/1991 – 08/1991
+### Junior Systems & Tooling Intern – Nordic Mail Systems | 05/1991 – 08/1991
 *Helsinki, Finland*
 * Built and tested a streaming C command-line log parser inspecting ~12,000 daily batch transfer records, replacing manual inspection checklists with structured summaries.
 * Implemented bounded retry and rate-throttling logic for serial terminal polling scripts, investigating and eliminating silent timeout failures during off-peak sync windows.
@@ -30,7 +30,7 @@ Computer Science undergraduate at the University of Helsinki with hands-on exper
 
 ---
 
-## Academic & Teaching Experience (Kept Separate from Corporate Tenure)
+## Academic & Teaching Experience
 
 ### Teaching Assistant, Operating Systems & C Programming – University of Helsinki | 09/1991 – Present
 *Helsinki, Finland*
@@ -38,7 +38,7 @@ Computer Science undergraduate at the University of Helsinki with hands-on exper
 * Built automated grading test harnesses in POSIX shell and `awk` using deterministic input/output fixtures, cutting manual grading time by ~50%.
 * Caught recurring student edge-case bugs and partnered with course instructors to revise two lab handouts and `gcc`/`gdb` debugging guides.
 
-### Undergraduate Lab Assistant – Helsinki Computing Centre (Fictional Demo Unit) | 09/1990 – 04/1991
+### Undergraduate Lab Assistant – Helsinki Computing Centre | 09/1990 – 04/1991
 *Helsinki, Finland*
 * Maintained C and x86 assembly utility scripts for text indexing and filesystem diagnostics on Minix workstations.
 * Automated nightly backup integrity verification across shared lab directories using `cron` jobs and checksum manifests.
@@ -58,12 +58,12 @@ Computer Science undergraduate at the University of Helsinki with hands-on exper
 ---
 
 ## Certifications
-* **POSIX & Unix Systems Programming Workshop** – University of Helsinki Computing Centre (Fictional) | 05/1991
-* **Systems Safety & Documentation Fundamentals Badge (Placeholder)** | 01/1992
+* **POSIX & Unix Systems Programming Workshop** – University of Helsinki Computing Centre | 05/1991
+* **Systems Safety & Documentation Fundamentals Badge** | 01/1992
 
 ---
 
 ## Languages
 * **Swedish:** Native
 * **Finnish:** Native / Bilingual
-* **English:** Professional Working Proficiency (B2/C1)
+* **English:** Advanced (C1)

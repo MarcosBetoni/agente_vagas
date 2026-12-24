@@ -55,7 +55,7 @@ def test_h3_experience_block_stays_together_on_same_page() -> None:
         "# Linus Torvalds",
         "## Experience",
     ]
-    for i in range(1, 56):
+    for i in range(1, 64):
         filler_lines.append(f"- Filler experience bullet number {i} describing sample work.")
 
     target_header = "UNIQUE_ROLE_HEADER_SHOULD_STAY_WITH_BULLETS"
@@ -132,3 +132,26 @@ def test_fallback_font_widths_work_without_ttf() -> None:
     assert reg("A") > reg("i")
     assert bold("A") >= reg("A")
     assert md2pdf.pdf_str("Cost $0 (demo)") == r"(Cost $0 \(demo\))"
+
+
+def test_demo_example_fits_on_one_clean_page(tmp_path: Path) -> None:
+    demo_md = REPO_ROOT / "examples" / "Linus-Torvalds-Resume-Confidential-SE.md"
+    out_pdf = tmp_path / "demo_one_page.pdf"
+
+    pages = md2pdf.convert_file(
+        demo_md,
+        out_pdf,
+        title="Linus Torvalds - Resume - Software Engineer",
+        author="Linus Torvalds",
+        lang="en",
+        max_pages=1,
+    )
+    assert pages == 1
+
+    raw = out_pdf.read_bytes()
+    text = " ".join(_decode_pdf_text(s) for s in _extract_page_streams(raw))
+    assert "demo snapshot: 02/1992" in text
+    assert "Advanced (C1)" in text
+    assert "KEPT SEPARATE" not in text.upper()
+    assert "$0.00" in text
+    assert r"\$" not in text

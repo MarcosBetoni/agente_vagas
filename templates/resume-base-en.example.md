@@ -1,7 +1,7 @@
 # Linus Torvalds
 **Computer Science Undergraduate | Systems Programming, C, Shell Scripting & CLI Tooling**
 
-> Demo Notice: Fictional persona inspired by an early-career Linus Torvalds (early 1990s, junior/academic level). All contact details, employers, metrics, and dates are synthetic placeholders.
+> Demo Notice: Fictional persona inspired by an early-career Linus Torvalds (demo snapshot: 02/1992, junior/academic level). All contact details, employers, metrics, and dates are synthetic placeholders.
 
 Helsinki, Finland (Open to Remote/Hybrid) | +00 (00) 00000-0000 | linus.demo@example.invalid | linkedin.com/in/example-linus | github.com/example-linus
 
@@ -22,7 +22,7 @@ Computer Science undergraduate at the University of Helsinki with hands-on focus
 
 ## Professional Experience
 
-### Junior Systems & Tooling Intern – Nordic Mail Systems (Fictional Demo Co.) | 05/1991 – 08/1991
+### Junior Systems & Tooling Intern – Nordic Mail Systems | 05/1991 – 08/1991
 *Helsinki, Finland*
 Maintained operational scripts, parsed batch logs, and automated routine transfer checks on Unix hosts.
 * Built a lightweight C command-line log parser to inspect ~12,000 daily batch transfer records, replacing manual inspection checklists with structured summaries.
@@ -31,7 +31,7 @@ Maintained operational scripts, parsed batch logs, and automated routine transfe
 
 ---
 
-## Academic & Teaching Experience (Kept Separate from Corporate Tenure)
+## Academic & Teaching Experience
 
 ### Teaching Assistant, Operating Systems & C Programming – University of Helsinki | 09/1991 – Present
 *Helsinki, Finland*
@@ -40,7 +40,7 @@ Maintained operational scripts, parsed batch logs, and automated routine transfe
 * Maintained lab documentation covering `gcc` compilation flags, `make` build files, and basic debugging with `gdb`.
 * Tracked recurring student error patterns and partnered with course instructors to revise two lab handouts.
 
-### Undergraduate Lab Assistant – Helsinki Computing Centre (Fictional Demo Unit) | 09/1990 – 04/1991
+### Undergraduate Lab Assistant – Helsinki Computing Centre | 09/1990 – 04/1991
 *Helsinki, Finland*
 * Assisted researchers with C and x86 assembly utility scripts for text indexing and basic filesystem diagnostics on Minix workstations.
 * Automated backup verification checksums across shared lab directories using nightly `cron` jobs and flat-file manifests.
@@ -60,12 +60,12 @@ Maintained operational scripts, parsed batch logs, and automated routine transfe
 ---
 
 ## Certifications
-* **POSIX & Unix Systems Programming Workshop** – University of Helsinki Computing Centre (Fictional) | 05/1991
-* **Systems Safety & Documentation Fundamentals Badge (Placeholder)** | 01/1992
+* **POSIX & Unix Systems Programming Workshop** – University of Helsinki Computing Centre | 05/1991
+* **Systems Safety & Documentation Fundamentals Badge** | 01/1992
 
 ---
 
 ## Languages
 * **Swedish:** Native
 * **Finnish:** Native / Bilingual
-* **English:** Professional Working Proficiency (B2/C1)
+* **English:** Advanced (C1)

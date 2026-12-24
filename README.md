@@ -2,7 +2,9 @@
 
 An open-source, privacy-first template for turning an LLM assistant into a structured **job-application and interview-preparation agent** — paired with a zero-dependency Markdown-to-PDF compiler (`tools/md2pdf.py`) built for clean, ATS-friendly resumes.
 
-> **Demo Persona Disclaimer:** Every example inside `templates/` uses a **fictional early-career Linus Torvalds persona** (Computer Science student at the University of Helsinki, early 1990s — strictly junior/academic scope). All contact details (`linus.demo@example.invalid`, `+00 (00) 00000-0000`, `linkedin.com/in/example-linus`, `github.com/example-linus`), employers, dates, and metrics are synthetic placeholders.
+> **Demo Persona Disclaimer:** Every example inside `templates/` and `examples/` uses a **fictional early-career Linus Torvalds persona** (University of Helsinki, demo snapshot: `02/1992` — strictly junior/academic scope). All contact details (`linus.demo@example.invalid`, `+00 (00) 00000-0000`, `linkedin.com/in/example-linus`, `github.com/example-linus`), employers, dates, and metrics are synthetic placeholders.
+>
+> Want to inspect a compiled 1-page ATS output? See [examples/Linus-Torvalds-Resume-Confidential-SE.pdf](examples/Linus-Torvalds-Resume-Confidential-SE.pdf) (source: [examples/Linus-Torvalds-Resume-Confidential-SE.md](examples/Linus-Torvalds-Resume-Confidential-SE.md)). To render a PNG preview locally with Poppler: `pdftoppm -png -r 150 -singlefile examples/Linus-Torvalds-Resume-Confidential-SE.pdf docs/demo-resume-preview`.
 
 ---
 
@@ -46,7 +48,8 @@ flowchart TD
 ├── AGENT_SPEC.md                     # Generic agent manual (truth rules, tracks, deliverables)
 ├── README.md                         # Project overview and customization guide
 ├── examples/
-│   └── Linus-Torvalds-Resume-Confidential-SE.md  # Tailored demo resume for a real job posting
+│   ├── Linus-Torvalds-Resume-Confidential-SE.md   # Tailored demo resume for a real job posting
+│   └── Linus-Torvalds-Resume-Confidential-SE.pdf  # Compiled 1-page ATS PDF output
 ├── templates/
 │   ├── academic-summary.example.md   # Secondary source template for academic/personal projects
 │   ├── cv-base-pt.example.md         # Portuguese ATS base resume (fictional demo persona)

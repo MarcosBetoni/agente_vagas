@@ -1,0 +1,127 @@
+%PDF-1.4
+%ту╧╙
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 10355 >>
+stream
+BT 1 0 0 1 40.00 791.89 Tm /F2 15.5 Tf (Linus ) Tj (Torvalds) Tj ET
+BT 1 0 0 1 40.00 779.39 Tm /F2 9.75 Tf (Software ) Tj (Engineering ) Tj (Candidate ) Tj (| ) Tj (Systems ) Tj (Programming, ) Tj (Automated ) Tj (Testing ) Tj (& ) Tj (Technical ) Tj (Documentation) Tj ET
+BT 1 0 0 1 40.00 767.59 Tm /F3 8.5 Tf (Demo ) Tj (Notice: ) Tj (Fictional ) Tj (early-career ) Tj (Linus ) Tj (Torvalds ) Tj (persona ) Tj (\(demo ) Tj (snapshot: ) Tj (02/1992\). ) Tj (Generated ) Tj (solely ) Tj (as ) Tj (an ) Tj (end-to-end ) Tj (test ) Tj (of ) Tj (the ) Tj (AI ) Tj ET
+BT 1 0 0 1 40.00 757.59 Tm /F3 8.5 Tf (Career ) Tj (Agent ) Tj (workflow; ) Tj (all ) Tj (contacts ) Tj (and ) Tj (entities ) Tj (are ) Tj (synthetic.) Tj ET
+BT 1 0 0 1 40.00 744.59 Tm /F1 9.75 Tf (Helsinki, ) Tj (Finland ) Tj (\(Open ) Tj (to ) Tj (Remote\) ) Tj (| ) Tj (+00 ) Tj (\(00\) ) Tj (00000-0000 ) Tj (| ) Tj (linus.demo@example.invalid ) Tj (| ) Tj ET
+BT 1 0 0 1 40.00 733.09 Tm /F1 9.75 Tf (linkedin.com/in/example-linus ) Tj (| ) Tj (github.com/example-linus) Tj ET
+BT 1 0 0 1 40.00 712.79 Tm /F2 10.5 Tf (PROFESSIONAL ) Tj (SUMMARY) Tj ET
+0.6 w 40.00 710.29 m 555.28 710.29 l S
+BT 1 0 0 1 40.00 696.79 Tm /F1 9.75 Tf (Computer ) Tj (Science ) Tj (undergraduate ) Tj (at ) Tj (the ) Tj (University ) Tj (of ) Tj (Helsinki ) Tj (with ) Tj (hands-on ) Tj (experience ) Tj (building, ) Tj (testing, ) Tj (and ) Tj ET
+BT 1 0 0 1 40.00 685.29 Tm /F1 9.75 Tf (explaining ) Tj (working ) Tj (software ) Tj (across ) Tj (internship ) Tj (and ) Tj (academic ) Tj (lab ) Tj (environments. ) Tj (Focused ) Tj (on ) Tj (clear ) Tj (technical ) Tj (writing, ) Tj ET
+BT 1 0 0 1 40.00 673.79 Tm /F1 9.75 Tf (reproducible ) Tj (test ) Tj (harnesses, ) Tj (low-level ) Tj (debugging, ) Tj (and ) Tj (reliable ) Tj (CLI ) Tj (tooling ) Tj (built ) Tj (at ) Tj ($0.00 ) Tj (licensing ) Tj (cost.) Tj ET
+BT 1 0 0 1 40.00 653.49 Tm /F2 10.5 Tf (TECHNICAL ) Tj (SKILLS) Tj ET
+0.6 w 40.00 650.99 m 555.28 650.99 l S
+BT 1 0 0 1 43.00 637.69 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 637.69 Tm /F2 9.75 Tf (Languages: ) Tj /F1 9.75 Tf (C, ) Tj (x86 ) Tj (Assembly, ) Tj (POSIX ) Tj (Shell ) Tj (\(sh\), ) Tj (awk, ) Tj (sed, ) Tj (Pascal, ) Tj (basic ) Tj (SQL) Tj ET
+BT 1 0 0 1 43.00 625.59 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 625.59 Tm /F2 9.75 Tf (Testing ) Tj (& ) Tj (Quality: ) Tj /F1 9.75 Tf (Automated ) Tj (I/O ) Tj (fixture ) Tj (testing, ) Tj (smoke-test ) Tj (checklists, ) Tj (gdb ) Tj (debugging, ) Tj (-Wall ) Tj (-Wextra ) Tj (build ) Tj ET
+BT 1 0 0 1 52.00 614.29 Tm /F1 9.75 Tf (hygiene, ) Tj (patch ) Tj (review) Tj ET
+BT 1 0 0 1 43.00 602.19 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 602.19 Tm /F2 9.75 Tf (Systems ) Tj (& ) Tj (Tooling: ) Tj /F1 9.75 Tf (Unix, ) Tj (Minix, ) Tj (gcc, ) Tj (make, ) Tj (cron, ) Tj (basic ) Tj (version ) Tj (control, ) Tj (technical ) Tj (documentation) Tj ET
+BT 1 0 0 1 43.00 590.09 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 590.09 Tm /F2 9.75 Tf (Foundations: ) Tj /F1 9.75 Tf (Data ) Tj (Structures, ) Tj (Operating ) Tj (Systems, ) Tj (Process ) Tj (Scheduling, ) Tj (File ) Tj (Systems) Tj ET
+BT 1 0 0 1 40.00 570.79 Tm /F2 10.5 Tf (PROFESSIONAL ) Tj (EXPERIENCE) Tj ET
+0.6 w 40.00 568.29 m 555.28 568.29 l S
+BT 1 0 0 1 40.00 551.79 Tm /F2 10 Tf (Junior ) Tj (Systems ) Tj (& ) Tj (Tooling ) Tj (Intern ) Tj (Ц ) Tj (Nordic ) Tj (Mail ) Tj (Systems ) Tj (| ) Tj (05/1991 ) Tj (Ц ) Tj (08/1991) Tj ET
+BT 1 0 0 1 40.00 539.99 Tm /F3 9.5 Tf (Helsinki, ) Tj (Finland) Tj ET
+BT 1 0 0 1 43.00 527.89 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 527.89 Tm /F1 9.75 Tf (Built ) Tj (and ) Tj (tested ) Tj (a ) Tj (streaming ) Tj (C ) Tj (command-line ) Tj (log ) Tj (parser ) Tj (inspecting ) Tj (~12,000 ) Tj (daily ) Tj (batch ) Tj (transfer ) Tj (records, ) Tj (replacing ) Tj ET
+BT 1 0 0 1 52.00 516.59 Tm /F1 9.75 Tf (manual ) Tj (inspection ) Tj (checklists ) Tj (with ) Tj (structured ) Tj (summaries.) Tj ET
+BT 1 0 0 1 43.00 504.49 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 504.49 Tm /F1 9.75 Tf (Implemented ) Tj (bounded ) Tj (retry ) Tj (and ) Tj (rate-throttling ) Tj (logic ) Tj (for ) Tj (serial ) Tj (terminal ) Tj (polling ) Tj (scripts, ) Tj (investigating ) Tj (and ) Tj (eliminating ) Tj ET
+BT 1 0 0 1 52.00 493.19 Tm /F1 9.75 Tf (silent ) Tj (timeout ) Tj (failures ) Tj (during ) Tj (off-peak ) Tj (sync ) Tj (windows.) Tj ET
+BT 1 0 0 1 43.00 481.09 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 481.09 Tm /F1 9.75 Tf (Documented ) Tj (configuration ) Tj (file ) Tj (formats ) Tj (and ) Tj (authored ) Tj (a ) Tj (reproducible ) Tj (smoke-test ) Tj (checklist ) Tj (used ) Tj (during ) Tj (release ) Tj ET
+BT 1 0 0 1 52.00 469.79 Tm /F1 9.75 Tf (handoffs ) Tj (so ) Tj (teammates ) Tj (could ) Tj (verify ) Tj (changes ) Tj (before ) Tj (shipping.) Tj ET
+BT 1 0 0 1 40.00 450.49 Tm /F2 10.5 Tf (ACADEMIC ) Tj (& ) Tj (TEACHING ) Tj (EXPERIENCE) Tj ET
+0.6 w 40.00 447.99 m 555.28 447.99 l S
+BT 1 0 0 1 40.00 431.49 Tm /F2 10 Tf (Teaching ) Tj (Assistant, ) Tj (Operating ) Tj (Systems ) Tj (& ) Tj (C ) Tj (Programming ) Tj (Ц ) Tj (University ) Tj (of ) Tj (Helsinki ) Tj (| ) Tj (09/1991 ) Tj (Ц ) Tj (Present) Tj ET
+BT 1 0 0 1 40.00 419.69 Tm /F3 9.5 Tf (Helsinki, ) Tj (Finland) Tj ET
+BT 1 0 0 1 43.00 407.59 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 407.59 Tm /F1 9.75 Tf (Explained ) Tj (working ) Tj (C ) Tj (code, ) Tj (pointers, ) Tj (memory ) Tj (management, ) Tj (and ) Tj (Unix ) Tj (shell ) Tj (scripting ) Tj (to ) Tj (~45 ) Tj (undergraduate ) Tj (students ) Tj ET
+BT 1 0 0 1 52.00 396.29 Tm /F1 9.75 Tf (during ) Tj (weekly ) Tj (lab ) Tj (sessions.) Tj ET
+BT 1 0 0 1 43.00 384.19 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 384.19 Tm /F1 9.75 Tf (Built ) Tj (automated ) Tj (grading ) Tj (test ) Tj (harnesses ) Tj (in ) Tj (POSIX ) Tj (shell ) Tj (and ) Tj (awk ) Tj (using ) Tj (deterministic ) Tj (input/output ) Tj (fixtures, ) Tj (cutting ) Tj ET
+BT 1 0 0 1 52.00 372.89 Tm /F1 9.75 Tf (manual ) Tj (grading ) Tj (time ) Tj (by ) Tj (~50%.) Tj ET
+BT 1 0 0 1 43.00 360.79 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 360.79 Tm /F1 9.75 Tf (Caught ) Tj (recurring ) Tj (student ) Tj (edge-case ) Tj (bugs ) Tj (and ) Tj (partnered ) Tj (with ) Tj (course ) Tj (instructors ) Tj (to ) Tj (revise ) Tj (two ) Tj (lab ) Tj (handouts ) Tj (and ) Tj ET
+BT 1 0 0 1 52.00 349.49 Tm /F1 9.75 Tf (gcc/gdb ) Tj (debugging ) Tj (guides.) Tj ET
+BT 1 0 0 1 40.00 334.19 Tm /F2 10 Tf (Undergraduate ) Tj (Lab ) Tj (Assistant ) Tj (Ц ) Tj (Helsinki ) Tj (Computing ) Tj (Centre ) Tj (| ) Tj (09/1990 ) Tj (Ц ) Tj (04/1991) Tj ET
+BT 1 0 0 1 40.00 322.39 Tm /F3 9.5 Tf (Helsinki, ) Tj (Finland) Tj ET
+BT 1 0 0 1 43.00 310.29 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 310.29 Tm /F1 9.75 Tf (Maintained ) Tj (C ) Tj (and ) Tj (x86 ) Tj (assembly ) Tj (utility ) Tj (scripts ) Tj (for ) Tj (text ) Tj (indexing ) Tj (and ) Tj (filesystem ) Tj (diagnostics ) Tj (on ) Tj (Minix ) Tj (workstations.) Tj ET
+BT 1 0 0 1 43.00 298.19 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 298.19 Tm /F1 9.75 Tf (Automated ) Tj (nightly ) Tj (backup ) Tj (integrity ) Tj (verification ) Tj (across ) Tj (shared ) Tj (lab ) Tj (directories ) Tj (using ) Tj (cron ) Tj (jobs ) Tj (and ) Tj (checksum ) Tj ET
+BT 1 0 0 1 52.00 286.89 Tm /F1 9.75 Tf (manifests.) Tj ET
+BT 1 0 0 1 40.00 267.59 Tm /F2 10.5 Tf (RELEVANT ) Tj (PROJECTS) Tj ET
+0.6 w 40.00 265.09 m 555.28 265.09 l S
+BT 1 0 0 1 43.00 251.79 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 251.79 Tm /F2 9.75 Tf (Hobby ) Tj (Terminal ) Tj (Emulator ) Tj (\(term-emu-demo\) ) Tj (Ц ) Tj (Personal ) Tj (Project: ) Tj /F1 9.75 Tf (Built ) Tj (out ) Tj (of ) Tj (curiosity ) Tj (in ) Tj (C ) Tj (and ) Tj (x86 ) Tj (assembly ) Tj (on ) Tj ET
+BT 1 0 0 1 52.00 240.49 Tm /F1 9.75 Tf (Minix ) Tj (to ) Tj (learn ) Tj (hardware ) Tj (interrupts ) Tj (and ) Tj (serial ) Tj (I/O ) Tj (buffering, ) Tj (paired ) Tj (with ) Tj (an ) Tj (automated ) Tj (escape-sequence ) Tj (test ) Tj (harness.) Tj ET
+BT 1 0 0 1 43.00 228.39 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 228.39 Tm /F2 9.75 Tf (Small ) Tj (C ) Tj (Utility ) Tj (Suite ) Tj (\(tiny-utils\) ) Tj (Ц ) Tj (Personal ) Tj (Project: ) Tj /F1 9.75 Tf (Developed ) Tj (POSIX-style ) Tj (CLI ) Tj (tools ) Tj (\(linecount, ) Tj (hexview, ) Tj (diff-lite\) ) Tj ET
+BT 1 0 0 1 52.00 217.09 Tm /F1 9.75 Tf (with ) Tj (Makefile ) Tj (builds, ) Tj (strict ) Tj (compiler ) Tj (warnings, ) Tj (and ) Tj ($0.00 ) Tj (licensing ) Tj (cost.) Tj ET
+BT 1 0 0 1 43.00 204.99 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 204.99 Tm /F2 9.75 Tf (Task ) Tj (Scheduler ) Tj (Simulator ) Tj (\(sched-sim\) ) Tj (Ц ) Tj (Academic ) Tj (Project: ) Tj /F1 9.75 Tf (Built ) Tj (a ) Tj (discrete-event ) Tj (C ) Tj (simulator ) Tj (comparing ) Tj ET
+BT 1 0 0 1 52.00 193.69 Tm /F1 9.75 Tf (Round-Robin, ) Tj (FIFO, ) Tj (and ) Tj (Priority ) Tj (scheduling ) Tj (across ) Tj (synthetic ) Tj (workloads ) Tj (with ) Tj (CSV ) Tj (metrics.) Tj ET
+BT 1 0 0 1 40.00 174.39 Tm /F2 10.5 Tf (EDUCATION) Tj ET
+0.6 w 40.00 171.89 m 555.28 171.89 l S
+BT 1 0 0 1 40.00 158.39 Tm /F2 9.75 Tf (B.Sc. ) Tj (in ) Tj (Computer ) Tj (Science ) Tj (\(In ) Tj (Progress\) ) Tj /F1 9.75 Tf (Ц ) Tj (University ) Tj (of ) Tj (Helsinki ) Tj (| ) Tj (09/1988 ) Tj (Ц ) Tj (06/1996 ) Tj (\(expected\)) Tj ET
+BT 1 0 0 1 40.00 138.09 Tm /F2 10.5 Tf (CERTIFICATIONS) Tj ET
+0.6 w 40.00 135.59 m 555.28 135.59 l S
+BT 1 0 0 1 43.00 122.29 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 122.29 Tm /F2 9.75 Tf (POSIX ) Tj (& ) Tj (Unix ) Tj (Systems ) Tj (Programming ) Tj (Workshop ) Tj /F1 9.75 Tf (Ц ) Tj (University ) Tj (of ) Tj (Helsinki ) Tj (Computing ) Tj (Centre ) Tj (| ) Tj (05/1991) Tj ET
+BT 1 0 0 1 43.00 110.19 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 110.19 Tm /F2 9.75 Tf (Systems ) Tj (Safety ) Tj (& ) Tj (Documentation ) Tj (Fundamentals ) Tj (Badge ) Tj /F1 9.75 Tf (| ) Tj (01/1992) Tj ET
+BT 1 0 0 1 40.00 90.89 Tm /F2 10.5 Tf (LANGUAGES) Tj ET
+0.6 w 40.00 88.39 m 555.28 88.39 l S
+BT 1 0 0 1 43.00 75.09 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 75.09 Tm /F2 9.75 Tf (Swedish: ) Tj /F1 9.75 Tf (Native) Tj ET
+BT 1 0 0 1 43.00 62.99 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 62.99 Tm /F2 9.75 Tf (Finnish: ) Tj /F1 9.75 Tf (Native ) Tj (/ ) Tj (Bilingual) Tj ET
+BT 1 0 0 1 43.00 50.89 Tm /F1 9.75 Tf (Х) Tj ET
+BT 1 0 0 1 52.00 50.89 Tm /F2 9.75 Tf (English: ) Tj /F1 9.75 Tf (Advanced ) Tj (\(C1\)) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Title (Linus Torvalds - Resume - Software Engineer) /Author (Linus Torvalds) >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 6 0 R /Lang (en) >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000000319 00000 n 
+0000010727 00000 n 
+0000010879 00000 n 
+0000010936 00000 n 
+0000011035 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R /Info 7 0 R >>
+startxref
+11095
+%%EOF

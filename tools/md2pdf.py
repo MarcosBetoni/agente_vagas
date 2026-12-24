@@ -28,7 +28,7 @@ from typing import Callable
 FONT_REF = {"R": "/F1", "B": "/F2", "I": "/F3"}
 
 PAGE_W, PAGE_H = 595.28, 841.89  # A4 in points
-MARGIN_X, MARGIN_T, MARGIN_B = 42.0, 40.0, 40.0
+MARGIN_X, MARGIN_T, MARGIN_B = 40.0, 32.0, 32.0
 USABLE_H = PAGE_H - MARGIN_T - MARGIN_B
 
 REGULAR_FONT_CANDIDATES = (
@@ -275,25 +275,25 @@ def group_blocks(items: list[tuple[str, str]]) -> list[tuple[str, list[tuple[str
 def measure_item(kind: str, text: str) -> float:
     content_w = PAGE_W - 2 * MARGIN_X
     if kind == "h1":
-        lines = wrap_runs(parse_runs(text, "B"), 16, content_w)
-        return len(lines) * 19 + 1
+        lines = wrap_runs(parse_runs(text, "B"), 15.5, content_w)
+        return len(lines) * 18 + 1
     if kind == "h2":
-        lines = wrap_runs(parse_runs(text.upper(), "B"), 11, content_w)
-        return 7 + len(lines) * 13.5 + 4.5
+        lines = wrap_runs(parse_runs(text.upper(), "B"), 10.5, content_w)
+        return 5.5 + len(lines) * 13 + 4.5
     if kind == "h3":
         lines = wrap_runs(parse_runs(text, "B"), 10, content_w)
-        return 4 + len(lines) * 12.4 + 0.5
+        return 3 + len(lines) * 11.5 + 0.5
     if kind == "li":
-        lines = wrap_runs(parse_runs(text), 10, content_w - 12)
-        return len(lines) * 12.4 + 1.5
+        lines = wrap_runs(parse_runs(text), 9.75, content_w - 12)
+        return len(lines) * 11.3 + 0.8
     if kind == "loc":
-        lines = wrap_runs(parse_runs(text, "I"), 10, content_w)
-        return len(lines) * 12.4 + 1
+        lines = wrap_runs(parse_runs(text, "I"), 9.5, content_w)
+        return len(lines) * 11.3 + 0.8
     if kind == "note":
         lines = wrap_runs(parse_runs(text, "I"), 8.5, content_w)
-        return len(lines) * 10.5 + 3
-    lines = wrap_runs(parse_runs(text), 10, content_w)
-    return len(lines) * 12.4 + 2.5
+        return len(lines) * 10.0 + 1.5
+    lines = wrap_runs(parse_runs(text), 9.75, content_w)
+    return len(lines) * 11.5 + 1.8
 
 
 class _PDFRenderer:
@@ -326,12 +326,12 @@ class _PDFRenderer:
     def paragraph(
         self,
         runs: list[tuple[str, str]],
-        size: float = 10,
-        lead: float = 12.4,
+        size: float = 9.75,
+        lead: float = 11.5,
         indent: float = 0.0,
         bullet: bool = False,
         before: float = 0.0,
-        after: float = 2.5,
+        after: float = 1.8,
     ) -> None:
         self.y -= before
         x = MARGIN_X + indent
@@ -354,19 +354,19 @@ class _PDFRenderer:
 
     def render_item(self, kind: str, text: str) -> None:
         if kind == "h1":
-            self.paragraph(parse_runs(text, "B"), size=16, lead=19, after=1)
+            self.paragraph(parse_runs(text, "B"), size=15.5, lead=18, after=1)
         elif kind == "h2":
-            self.ensure(42)
-            self.paragraph(parse_runs(text.upper(), "B"), size=11, lead=13.5, before=7, after=0)
+            self.ensure(40)
+            self.paragraph(parse_runs(text.upper(), "B"), size=10.5, lead=13, before=5.5, after=0)
             self.rule()
         elif kind == "h3":
-            self.paragraph(parse_runs(text, "B"), size=10, lead=12.4, before=4, after=0.5)
+            self.paragraph(parse_runs(text, "B"), size=10, lead=11.5, before=3, after=0.5)
         elif kind == "li":
-            self.paragraph(parse_runs(text), indent=12, bullet=True, after=1.5)
+            self.paragraph(parse_runs(text), size=9.75, lead=11.3, indent=12, bullet=True, after=0.8)
         elif kind == "loc":
-            self.paragraph(parse_runs(text, "I"), after=1)
+            self.paragraph(parse_runs(text, "I"), size=9.5, lead=11.3, after=0.8)
         elif kind == "note":
-            self.paragraph(parse_runs(text, "I"), size=8.5, lead=10.5, after=3)
+            self.paragraph(parse_runs(text, "I"), size=8.5, lead=10.0, after=1.5)
         else:
             self.paragraph(parse_runs(text))
 

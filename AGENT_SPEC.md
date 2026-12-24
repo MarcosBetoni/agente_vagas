@@ -48,6 +48,7 @@ Configure your private sources in strict priority order:
   - Count only corporate/paid industry roles in total years of experience.
   - Never round up or double-count overlapping periods.
   - List university labs, student organizations, and personal projects separately — never inflate corporate tenure with them.
+  - **No internal instructions in final output:** Never leak internal calculation notes or prompt rules into final resume headings or bullets (for example, write `Academic & Teaching Experience`, never `Academic & Teaching Experience (Kept Separate from Corporate Tenure)`).
 - **Using Academic & Personal Projects:**
   - Professional experience takes precedence. Use academic/personal projects only to cover job requirements that paid work does not cover.
   - Always place them under **Projects**, never under **Professional Experience**, and always respect their documented *"Limits to respect when citing"*.
