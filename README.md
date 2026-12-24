@@ -45,6 +45,8 @@ flowchart TD
 ├── .gitignore                        # Keeps real CVs, LinkedIn exports, and applications private
 ├── AGENT_SPEC.md                     # Generic agent manual (truth rules, tracks, deliverables)
 ├── README.md                         # Project overview and customization guide
+├── examples/
+│   └── Linus-Torvalds-Resume-Confidential-SE.md  # Tailored demo resume for a real job posting
 ├── templates/
 │   ├── academic-summary.example.md   # Secondary source template for academic/personal projects
 │   ├── cv-base-pt.example.md         # Portuguese ATS base resume (fictional demo persona)
@@ -69,7 +71,8 @@ flowchart TD
    - Add an `experience-summary.local.md` file with your verified work history and metrics (this is Priority 1 in `AGENT_SPEC.md`).
    - Optionally drop your exported LinkedIn PDF locally (ignored by `.gitignore`).
 3. **Update `AGENT_SPEC.md` locally** (or keep your personal notes in `experience-summary.local.md`) with your target tracks, languages, and real known gaps.
-4. **Generate a PDF from any Markdown resume:**
+4. **Inspect a tailored example or generate a PDF from any Markdown resume:**
+   See [examples/Linus-Torvalds-Resume-Confidential-SE.md](examples/Linus-Torvalds-Resume-Confidential-SE.md) for a complete tailored output using the fictional demo persona, or compile your own:
    ```bash
    python tools/md2pdf.py templates/resume-base-en.example.md out.pdf \
      --title "Linus Torvalds - Resume" \
